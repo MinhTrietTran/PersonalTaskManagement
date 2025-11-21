@@ -1,0 +1,11 @@
+# .NET
+TaskApi/bin/
+TaskApi/obj/
+.vscode/
+*.user
+*.pdb
+# Node
+task-client/node_modules/
+task-client/dist/
+task-client/.env
+.DS_Store
